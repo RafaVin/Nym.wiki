@@ -1,5 +1,5 @@
 
-🎡 Mixnodes
+## 🎡 Mixnodes
 
 [@BelfegorNym](https://t.me/BelfegorNym) - France / Gravelines - OVH
 8xp7crEcXtnBJffrhkUHF9Tr6DbvxadoppwfHkstN9sw
@@ -25,13 +25,13 @@ D58EM1Sb69tDpJBtUB4LevwyN28AMTFaqjsM8p8NhNpE
 [@brownhole](https://t.me/brownhole) - Finlande / Helsinki 
 CG4zUoyzgXA4xVjpEiFTQTeEwuZ5bmLcZGuCnVt1bW4B
 
-⛩ Gateways 
+## ⛩ Gateways 
 
 [@Oheka](https://t.me/Oheka) et [@svenHash](https://t.me/svenHash) - [nym.notrustverify.ch](https://nym.notrustverify.ch/)
 EBT8jTD8o4tKng2NXrrcrzVhJiBnKpT1bJy5CMeArt2w
 
-⚠️ Ces nodes sont gérés par la communauté elle-même et non par la société Nym Technologies qui n'est en aucun cas responsable des performances de ceux-ci. ⚠️
-Renseignez-vous bien avant de déléguer.
+**⚠️ Ces nodes sont gérés par la communauté elle-même et non par la société Nym Technologies qui n'est en aucun cas responsable des performances de ceux-ci. ⚠️**
+**Renseignez-vous bien avant de déléguer.**
 
 ‐--------------‐----------------------------------------------
 
