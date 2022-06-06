@@ -1,6 +1,6 @@
 **WIKI**
 
-* [Accueil](https://github.com/RafaVin/Nym/wiki/Accueil)
+* [Accueil](https://github.com/RafaVin/Nym/wiki)
 
 **Tutoriels**
 
