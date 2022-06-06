@@ -1,1 +1,1 @@
-**Bienvenue sur le Wiki de Nym !**
+**Bienvenue sur le Wiki communautaire de Nym France !**
