@@ -1,9 +1,4 @@
-Bienvenue sur le Wiki communautaire de Nym France !
-
-* Comment déléguer ces tokens ?
-
-
-
+### Bienvenue sur le Wiki communautaire de Nym France !
 
 🖥 Site de Nym : 
 https://nymtech.net/
