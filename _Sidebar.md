@@ -10,3 +10,5 @@
 **Ressources communautaire**
 
 * [Liste des Identity Keys des différents Mixnodes de la communauté Nym francophone](https://github.com/RafaVin/Nym/wiki/Liste-des-Identity-Keys-des-différents-Mixnodes-de-la-communauté-Nym-francophone)
+
+[Liens utiles](https://github.com/RafaVin/Nym/wiki/Liens-utiles)
