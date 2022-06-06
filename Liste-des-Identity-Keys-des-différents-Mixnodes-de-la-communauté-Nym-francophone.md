@@ -1,28 +1,28 @@
 
 🎡 Mixnodes
 
-[@BelfegorNym](https://t.me/BelfegorNym) - 🇫🇷 Gravelines - OVH
+[@BelfegorNym](https://t.me/BelfegorNym) - France / Gravelines - OVH
 8xp7crEcXtnBJffrhkUHF9Tr6DbvxadoppwfHkstN9sw
 
-[@svenHash](https://t.me/svenHash)  - [nym.crystal-network.ch](https://nym.crystal-network.ch/) - 🇨🇭Genève
+[@svenHash](https://t.me/svenHash)  - [nym.crystal-network.ch](https://nym.crystal-network.ch/) - Suisse / Genève
 8yUiemFkRGQdMbLJ67qkAWDi9Ygj4GTAofdgqQeM5NMh
 
-[@Oheka](https://t.me/Oheka) et [@svenHash](https://t.me/svenHash) - [nym.notrustverify.ch](https://nym.notrustverify.ch/) - 🇨🇭Zurich
+[@Oheka](https://t.me/Oheka) et [@svenHash](https://t.me/svenHash) - [nym.notrustverify.ch](https://nym.notrustverify.ch/) - Suisse / Zurich
 APxUbCmGp4K9qDzvwVADJFNu8S3JV1AJBw7q6bS5KN9E
 
-[@DrogB00t](https://t.me/DrogB00t) - 🇫🇷 Marseille
+[@DrogB00t](https://t.me/DrogB00t) - France / Marseille
 WkChC6sf6S1uPFYiigSr8eCqFeLGXKo45K51oso2cJ3
 
-[@SinassEnigma](https://t.me/SinassEnigma) - 🇩🇪 Francfort
+[@SinassEnigma](https://t.me/SinassEnigma) - Allemagne / Francfort
 GvtgD31C3gaygvagHCSLiKPpjtPRZ8hYz34kAZgkxhjT
 
-[@alexbfr](https://t.me/alexbfr) - 🇺🇸 New-York
+[@alexbfr](https://t.me/alexbfr) - USA / New-York
 93SM33b2hxtaf4FU1myHjQkfswQ2rsyFjRV5gLFjD41X
 
-[@n0bra1in](https://t.me/n0bra1in) - 🇫🇷 Paris 
+[@n0bra1in](https://t.me/n0bra1in) - France / Paris 
 D58EM1Sb69tDpJBtUB4LevwyN28AMTFaqjsM8p8NhNpE
 
-[@brownhole](https://t.me/brownhole) - 🇫🇮 Helsinki 
+[@brownhole](https://t.me/brownhole) - Finlande / Helsinki 
 CG4zUoyzgXA4xVjpEiFTQTeEwuZ5bmLcZGuCnVt1bW4B
 
 ⛩ Gateways 
