@@ -30,7 +30,7 @@ CG4zUoyzgXA4xVjpEiFTQTeEwuZ5bmLcZGuCnVt1bW4B
 [@Oheka](https://t.me/Oheka) et [@svenHash](https://t.me/svenHash) - [nym.notrustverify.ch](https://nym.notrustverify.ch/)
 EBT8jTD8o4tKng2NXrrcrzVhJiBnKpT1bJy5CMeArt2w
 
-⚠️ Ces nodes sont gérés par la communauté elle-même et non par la société Nym Technologies qui n'est en aucun cas résponsable des performances de ceux-ci. ⚠️
+⚠️ Ces nodes sont gérés par la communauté elle-même et non par la société Nym Technologies qui n'est en aucun cas responsable des performances de ceux-ci. ⚠️
 Renseignez-vous bien avant de déléguer.
 
 ‐--------------‐----------------------------------------------
