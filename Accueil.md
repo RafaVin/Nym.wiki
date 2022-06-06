@@ -1,5 +1,10 @@
 Bienvenue sur le Wiki communautaire de Nym France !
 
+* Comment déléguer ces tokens ?
+
+
+
+
 🖥 Site de Nym : 
 https://nymtech.net/
 👾 Discord : 
