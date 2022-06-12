@@ -15,7 +15,7 @@ Dans le cas où vous ne voulez pas utiliser votre nym-socks5-client, rendez-vous
 Téléchargement du nym-socks5-client
 Cette étape va permettre de télécharger le programme pour communiquer avec le mixnet et envoyer/recevoir des paquets
 
-https://gist.github.com/sven-hash/554215b41b299344bf87b6d4bd05a3b4#file-download-sh
+<script src="https://gist.github.com/sven-hash/554215b41b299344bf87b6d4bd05a3b4.js"></script>
 
 Initialisation et lancement du nym-socks5-client
 
