@@ -1,8 +1,6 @@
-Utiliser le réseau mixnet de Nym
-
-Le réseau mixnet est fait pour être utilisé, donc cet article va montrer comment mettre en place les éléments pour le tester.
-
 ![image](https://user-images.githubusercontent.com/106813665/173248694-7a905de3-fcf2-453d-8ee8-8bf1a740fbb6.png)
+
+_Le réseau mixnet est fait pour être utilisé, donc cet article va montrer comment mettre en place les éléments pour le tester._
 
 La démonstration se fait sur un OS GNU/Linux et en ligne de commande
 
@@ -15,19 +13,64 @@ Dans le cas où vous ne voulez pas utiliser votre nym-socks5-client, rendez-vous
 Téléchargement du nym-socks5-client
 Cette étape va permettre de télécharger le programme pour communiquer avec le mixnet et envoyer/recevoir des paquets
 
-<script src="https://gist.github.com/sven-hash/554215b41b299344bf87b6d4bd05a3b4.js"></script>
+`cd ~/Downloads`
+
+`# Download the client`
+`wget https://github.com/nymtech/nym/releases/download/nym-binaries-1.0.1/nym-socks5-client`
+
+`# Set execution permission`
+`chmod +x nym-socks5-client`
 
 Initialisation et lancement du nym-socks5-client
 
 Il faut initialiser le client avec un “Service Provider”, par exemple 4auj7CMPkzLfM77NcFWFqY2fqbm65gFKLj9wbJRLxQV4.2ju5QkPtiUYUhXRWvsxTjS7kqd5ZVgrVEsM5k9S7DBMK@EBT8jTD8o4tKng2NXrrcrzVhJiBnKpT1bJy5CMeArt2w
 
-https://gist.github.com/sven-hash/c4b1e46a84cc72555ad139edc5a439f7#file-start-sh
+`cd ~/Downloads`
+
+`# Init the client`
+`./nym-socks5-client init --id network-client --provider 4auj7CMPkzLfM77NcFWFqY2fqbm65gFKLj9wbJRLxQV4.2ju5QkPtiUYUhXRWvsxTjS7kqd5ZVgrVEsM5k9S7DBMK@EBT8jTD8o4tKng2NXrrcrzVhJiBnKpT1bJy5CMeArt2w`
+
+`# Run the client`
+`./nym-socks5-client run --id network-client`
 
 Il ne faut pas fermer la fenêtre du terminal, sinon la connexion sera coupée
 
 Le “Service Provider” donné en exmple est mis en place par No Trust Verify et pour éviter de perdre le contrôle une liste d’URL sont autorisées. Pour rajouter vos URL, connectez-vous avec nous sur https://t.me/notrustverify
 
-https://gist.github.com/sven-hash/60e04f5467180a7f07d8b13773acdfb2#file-allowed-list
+`nymtech.net`
+`ifconfig.me`
+`iplocation.net`
+`rgbfaq.com`
+`notrustverify.cn`
+`nym.notrustverify.ch`
+`mempool.space`
+`duckduckgo.com`
+`telegram.com`
+`2001:b28:f23d:f001:0:0:0:a`
+`149.154.175.54`
+`149.154.167.41`
+`149.154.167.91`
+`2001:67c:4e8:f004:0:0:0:a`
+`149.154.165.111`
+`91.108.56.128`
+`bam.eu01.nr-data.net`
+`nr-data.net`
+`149.154.167.151`
+`014.fr`
+`speedtest.net`
+`ooklaserver.net`
+`swisscenter.com`
+`149.154.175.100`
+`2606:4700:440e:0:0:0:6812:2fe1`
+`2606:4700:440e:0:0:0:ac40:9c1f`
+`librespeed.org`
+`nixnet.services`
+`2001:67c:4e8:f004:0:0:0:a`
+`195.201.160.168`
+`[2001:67c:4e8:f002:0:0:0:a]`
+`basspistol.org`
+`basspistol.com`
+`liberapay.com`
 
 Configuration du Navigateur (Brave)
 Pour connecter le proxy Socks5 il faut une extension, https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif fait bien l’affaire.
