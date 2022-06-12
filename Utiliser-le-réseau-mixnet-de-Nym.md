@@ -128,6 +128,9 @@ Site: https://nym.notrustverify.ch/
 
 Groupe Telegram : https://t.me/notrustverify
 
-Ce tuto vous est proposé par @cgi_bin et notrustverify
+Ce tuto vous est proposé par [No Trust Verify](https://nym.notrustverify.ch/)
+Identity Key : APxUbCmGp4K9qDzvwVADJFNu8S3JV1AJBw7q6bS5KN9E
 
 Source : https://medium.com/notrustverify/utiliser-le-réseau-mixnet-de-nym-e5338266f3ab
+
+⚠️ No Trust Verify n'est pas associé à Nym Technologies. Ce tuto est strictement communautaire et non proposé par Nym Technologies ⚠️
